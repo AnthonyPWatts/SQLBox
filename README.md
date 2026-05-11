@@ -1,24 +1,12 @@
-# SQLBox
-A tool for quickly turning a directory of SQL files into a running database.
+## Status
 
-## Overview
-SQLBox is a lightweight, extensible tool designed to quickly transform a directory of ordered SQL files into a fully deployed database. It aims to streamline local development and deployment workflows by automating database creation and management from structured SQL scripts.
+SQLBox is an early-stage tooling experiment for turning a directory of SQL files into a repeatable local database setup.
 
-## Key Features
-- **Supports Multiple Databases**: Initially targeting SQL Server and PostgreSQL, with an architecture designed for easy extension to other databases.
-- **Local and Cloud Deployment**: Enables running databases locally in Docker containers or deploying to cloud platforms like Azure and AWS.
-- **Simple Configuration**: Uses a structured directory of numbered SQL files to define database schema and seed data.
-- **Automated Execution**: Ensures SQL files are applied in the correct order for reliable database creation.
+The intended direction is:
 
-## Future Roadmap
-- Expand support for additional databases.
-- Provide a CLI tool for managing database deployments.
-- Enhance cloud deployment options with built-in Terraform support.
-- Introduce database versioning and rollback capabilities.
+- define a SQL source directory
+- initialise or reset a local SQL Server container/database
+- apply scripts in a predictable order
+- make ad-hoc database experiments easier to reproduce
 
-## Getting Started
-To be defined as development progresses.
-
-## License
-MIT
-
+Usage examples will be added as the command-line surface settles.
